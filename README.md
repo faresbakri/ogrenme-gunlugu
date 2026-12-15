@@ -1,0 +1,2 @@
+# ogrenme-gunlugu
+ogrenme gunlugu
